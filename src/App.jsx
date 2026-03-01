@@ -10,7 +10,7 @@ import SearchPage from "./Pages/SearchPage.jsx";
 import AdminDashboard from "./Pages/Admin/AdminDashboard.jsx";
 import UsersPage from "./Pages/Admin/UsersPage.jsx";
 import ProductsPage from "./Pages/Admin/ProductsPage.jsx";
-import OrdersPage from "./Pages/Admin/OrdersPage";
+import OrdersPage from "./Pages/Admin/OrdersPage.jsx";
 import AddProductPage from "./Pages/Admin/AddProductPage";
 import EditProductPage from "./Pages/Admin/EditProductPage";
 import AdminRoute from "./Components/Layout/AdminRoute.jsx";
