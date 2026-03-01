@@ -23,7 +23,7 @@ export default function HomePage() {
 
   useEffect(() => {
     const interval = setInterval(() => {
-      nextSlide();
+      setCurrentSlider((prev) => (prev + 1) % sliderImages.length);
     }, 3000);
 
     return () => clearInterval(interval);

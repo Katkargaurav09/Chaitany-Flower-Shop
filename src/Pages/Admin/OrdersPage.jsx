@@ -1,8 +1,7 @@
-import React, { useState } from "react";
-import { products as initialProducts } from "./../../data/products";
+import React from "react";
 import "./OrdersPage.css";
 import { FaPlus } from "react-icons/fa6";
-import { useNavigate, useOutletContext } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 
 export default function OrdersPage() {
   const navigate = useNavigate();
