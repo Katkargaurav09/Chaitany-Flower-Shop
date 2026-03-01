@@ -27,7 +27,7 @@ export default function HomePage() {
     }, 3000);
 
     return () => clearInterval(interval);
-  }, []);
+  }, [sliderImages.length]);
 
   const prevSlide = () => {
     setCurrentSlider((prev) =>
