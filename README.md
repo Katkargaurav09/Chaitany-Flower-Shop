@@ -31,7 +31,7 @@ This project was bootstrapped using **Create React App**, and it showcases a use
 ├── .gitignore
 ├── package.json
 ├── package-lock.json
-└── README.md
+└── README.md```
 
 ---
 
