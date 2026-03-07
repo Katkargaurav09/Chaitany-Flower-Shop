@@ -4,9 +4,10 @@ import {
   IoIosArrowBack,
   IoIosArrowRoundForward,
 } from "react-icons/io";
-import RedRose from "../assets/images/Bouquet/Red rose bonquet.jpeg";
-import MixRose from "../assets/images/Bouquet/Mix Rose bonquet.jpeg";
-import BigRose from "../assets/images/Bouquet/Red rose big bonquet.jpeg";
+import RedRose from "../assets/images/Slider images/landscape_Mix Rose bonquet.jpeg";
+import MixRose from "../assets/images/Slider images/landscape_Pink rose bonquet.jpeg";
+import BigRose from "../assets/images/Slider images/landscape_Red and pink rose bonquet.jpeg";
+import RedBigRose from "../assets/images/Slider images/landscape_Red rose big bonquet.jpeg";
 import "./HomePage.css";
 import { Link } from "react-router-dom";
 
@@ -15,7 +16,7 @@ import { collection, getDocs } from "firebase/firestore";
 
 export default function HomePage() {
   const [visibleProducts, setVisibleProducts] = useState(6);
-  const sliderImages = [RedRose, MixRose, BigRose];
+  const sliderImages = [RedRose, MixRose, BigRose,RedBigRose];
   const [currentSlider, setCurrentSlider] = useState(0);
   const [products, setProducts] = useState([]);
 
